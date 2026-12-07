@@ -1,4 +1,13 @@
+## Evidências do Laboratório
 
+### 1. Ambiente Kali Linux
+![Kali Linux](images/01-kali-linux.png)
+
+### 2. Teste de conectividade
+![Teste de conectividade](images/02-teste-conectividade.png)
+
+### 3. Configuração de rede Bridge
+![Rede Bridge](images/03-rede-bridge.png)
 # Projeto de Phishing - DIO
 
 ## Introdução
@@ -39,11 +48,17 @@ da informação.
 ## Evidências do Laboratório
 
 ### 1. Ambiente Kali Linux
-
 ![Kali Linux](images/01-kali-linux.png)
+
+### 2. Teste de conectividade
+![Teste de conectividade](images/02-teste-conectividade.png)
+
+### 3. Configuração de rede Bridge
+![Rede Bridge](images/03-rede-bridge.png)
 
 ## Repositório
 
 Projeto desenvolvido como atividade prática
 da formação em Cibersegurança da DIO.
+
 
