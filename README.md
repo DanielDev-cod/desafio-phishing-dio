@@ -1,3 +1,4 @@
+
 # Projeto de Phishing - DIO
 
 ## Introdução
@@ -33,4 +34,15 @@ utilizando páginas fictícias e dados de teste.
 O projeto demonstra conceitos de engenharia social
 e a importância da conscientização em segurança
 da informação.«
+
+## Evidências do Laboratório
+
+### 1. Ambiente Kali Linux
+
+![Kali Linux](images/01-kali-linux.png)
+
+## Repositório
+
+Projeto desenvolvido como atividade prática
+da formação em Cibersegurança da DIO.
 
