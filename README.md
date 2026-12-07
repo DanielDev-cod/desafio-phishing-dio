@@ -62,3 +62,28 @@ Projeto desenvolvido como atividade prática
 da formação em Cibersegurança da DIO.
 
 
+## 5. Simulação de Conscientização sobre Phishing
+
+Foi desenvolvida uma página demonstrativa de um portal corporativo fictício para fins educacionais.
+
+### Objetivo
+Demonstrar como páginas falsas podem ser utilizadas em ataques de phishing e conscientizar os usuários sobre os riscos de compartilhar informações em sites desconhecidos.
+
+### Características da simulação
+- Interface fictícia de acesso corporativo.
+- Campos demonstrativos de usuário e senha.
+- Aviso educativo sobre segurança digital.
+- Nenhuma informação é coletada ou transmitida.
+
+### Evidência da simulação
+![Página demonstrativa](images/04-simulacao-pagina.png)
+
+### Aprendizados
+- Identificação de páginas suspeitas.
+- Importância da verificação de URLs.
+- Proteção de credenciais.
+- Conscientização sobre engenharia social.
+
+### Resultado
+A atividade demonstra, em ambiente controlado, como a conscientização dos usuários contribui para a prevenção de ataques de phishing.
+
